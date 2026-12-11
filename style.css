@@ -1,0 +1,37 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: #3a182b;
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+}
+
+#ui {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+.love_word {
+  position: absolute;
+  color: #ea80b0;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-shadow: 0 0 8px #fff, 0 0 16px #ea80b0;
+  transform: translate(-50%, -50%);
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #ea80b0;
+  }
+  to {
+    text-shadow: 0 0 12px #fff, 0 0 20px #ea80b0;
+  }
+}
